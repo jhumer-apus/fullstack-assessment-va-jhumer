@@ -32,3 +32,11 @@ The frontend should fetch data from `http://localhost:3000/pokemons` and display
 - You can use any styling approach such as vanilla CSS, CSS modules, Tailwind CSS, or any other library.
 - Make it look like pokemon cards or whatever you would like.
 - Add any additional features if you have time.
+
+## Jhumer's Notes
+
+Additonal Libraries Installed:
+- Axios
+- Tanstack
+- TailwindCSS
+- Lodash Debounce
